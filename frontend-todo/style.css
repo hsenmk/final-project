@@ -1,0 +1,127 @@
+ body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: white;
+  color: black;
+  max-width: 500px;
+  margin: auto;
+} 
+* 
+body.dark {
+  background: #222;
+  color: #eee;
+} */
+
+
+#controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+
+
+button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: 2px solid #333;
+  border-radius: 5px;
+  background-color: #f0f0f0; /* Light mode background */
+  color: black;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body.dark button {
+  background-color: #444;  /* Dark mode background */
+  color: white;
+  border-color: #aaa;
+}
+
+
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: #eee;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  gap: 10px;
+}
+
+body.dark li {
+  background: #444;
+}
+
+li span {
+  flex: 1 1 100%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  flex-shrink: 0;
+}
+
+
+
+button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+
+
+.button-group {
+  display: flex;
+  gap: 5px; /* small space between buttons */
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+/* 
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  } */
+   
+li {
+  flex-wrap: nowrap; /* prevent buttons from wrapping to next line */
+  gap: 10px; /* keep gap between text and button group */
+}
+
+  li button {
+    width: 100%;
+    margin: 5px 0 0 0;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+  }
+
+  li span {
+    font-size: 1rem;
+  }
+}
+
+
